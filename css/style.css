@@ -1,0 +1,132 @@
+body{
+    overflow-x: hidden;
+}
+.header{
+    height: 75px;
+    padding-top: 15px;
+}
+.hh{
+    float: left;
+}
+.ul{
+    display: flex;
+    list-style-type: none;
+    float: right;
+}
+li{
+    margin:10px 25px 0px 25px;
+}
+.but{
+    height: 50px;
+    width: 150px;
+    background-color: blue;
+    color: aliceblue;
+    border-radius: 3px;
+    border-style: hidden;   
+}
+.hhh{
+    margin-top: 150px;
+    font-size: 65px;
+}
+.bu{
+    height: 50px;
+    width: 150px;
+    background-color: blue;
+    color: aliceblue;
+    border-radius: 3px;
+    border-style: hidden; 
+}
+.bu:hover{
+    background-color:aliceblue ;
+    color:blue ;
+    border-radius: 3px;
+    border-style: hidden;
+}
+img{
+    width: 100%;
+}
+.im{
+    width: 100%;
+    height: 450px;
+}
+.p{
+    font-size: 20px;
+}
+.b{
+    height: 50px;
+    width: 250px;
+    background-color: blue;
+    color: aliceblue;
+    border-radius: 3px;
+    border-style: hidden;
+}
+.b:hover{
+    background-color:aliceblue ;
+    color:blue ;
+    border-radius: 3px;
+    border-style: hidden;
+}
+
+.hb{
+    color: blue;
+    text-align: center;
+}
+.u{
+    display: flex;
+    list-style-type: none;
+}
+.hul{
+ margin-left: 36%;
+}
+.ll{
+    text-align: center;
+}
+.text{
+    width: 90%;
+    font-size: 20px;
+}
+.cc{
+    margin: 0px 45px;
+}
+.hide{
+    display: none;
+}
+
+.dark{
+ bottom: 10px;
+ right: 10px;
+ position: fixed;
+ border-radius: 50%;
+ height: 38px;
+}
+.light{
+ bottom: 10px;
+ right: 10px;
+ position: fixed;
+ border-radius: 50%;
+ height: 38px;
+}
+.bun{
+    bottom: 10px;
+    left: 10px;
+    background-color: blue;
+    position: fixed;
+    border-radius: 50%;
+    height: 38px;
+}
+
+@media (max-width:1000px) {
+   .i{
+    margin-top: 30px;
+   }
+   .im{
+    width: 100%;
+    height: 550px;
+   }
+   .cc{
+    margin: 30px 0px 30px 350px;
+   }
+   .hul{
+    margin-left: 24%;
+   }
+}
